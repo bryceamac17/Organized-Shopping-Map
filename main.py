@@ -1,3 +1,6 @@
+from sorting import print_shopping_route
+from layout import print_shopping_layout
+
 def main():
     """Test the assigned functions using the example cart from the PDF."""
     cart = {} #Should this be its own json file we manage? 
@@ -7,7 +10,8 @@ def main():
         print("\n1. Enter Item")
         print("2. Find Item Location")
         print("3. Summarize Cart")
-      #Other options here!!!!
+        print("4. Print Shopping Layout")
+        print("5. Image Shopping Layout")
         print("6. Exit")
         choice = input("Choose an option: ").strip()
 
@@ -17,11 +21,15 @@ def main():
             find_item_location(cart)
         elif choice == "3":
             checkout_summary(cart)
+        elif choice == "4":
+            print_shopping_route(cart)
+        elif choice == "5":
+            print_shopping_layout(cart)
         elif choice == "6":
             print("Goodbye!")
             break
         else:
-            print("Invalid option. Choose 1, 2, 3, or 6.")
+            print("Invalid option. Choose 1, 2, 3, 4, 5, or 6.")
 
 
 main()

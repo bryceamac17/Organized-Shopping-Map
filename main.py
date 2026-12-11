@@ -1,6 +1,7 @@
 from sorting import print_shopping_route
 from layout import print_shopping_layout
 from shopping_cart import save_cart, load_cart
+from cart import enter_item, find_item_location, checkout_summary
 
 def main():
     """Test the assigned functions using the example cart from the PDF."""

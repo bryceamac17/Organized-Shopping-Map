@@ -1,9 +1,10 @@
 from sorting import print_shopping_route
 from layout import print_shopping_layout
+from shopping_cart import save_cart, load_cart
 
 def main():
     """Test the assigned functions using the example cart from the PDF."""
-    cart = {} #Should this be its own json file we manage? 
+    cart = load_cart() #Should this be its own json file we manage? 
 
     # Keep the PDF's option numbers; layout options 4 and 5 are outside this scope.
     while True:
@@ -26,6 +27,7 @@ def main():
         elif choice == "5":
             print_shopping_layout(cart)
         elif choice == "6":
+            save_cart(cart)
             print("Goodbye!")
             break
         else:

@@ -10,11 +10,14 @@ def get_positive_integer(prompt):
 
 
 def get_nonnegative_decimal(prompt):
-    """Read a nonnegative decimal number for a price, tax rate, or fee."""
     while True:
-        text = input(prompt)
-        if text.isdecimal():
-            return float(text)
+        try:
+            number = float(input(prompt))
+            if number >= 0:
+                return number
+        except ValueError:
+            pass
+
         print("Enter a number 0 or greater, without $ or %.")
 
 def enter_item(cart):
@@ -32,6 +35,9 @@ def enter_item(cart):
 
     aisle = get_positive_integer("Aisle number: ")
     section = get_positive_integer("Section number: ")
+    while section > 4:
+        print("Section must be between 1 and 4.")
+        section = get_positive_integer("Section number: ")
     price = get_nonnegative_decimal("Price per unit: $")
     quantity = get_positive_integer("Quantity to purchase: ")
 

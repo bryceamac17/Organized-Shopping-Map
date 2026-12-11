@@ -5,16 +5,17 @@
 #     "Rice": {"aisle": 3, "section": 1, "price": 4.99, "quantity": 1}
 # }
 
-cart = {
-    "Bread": {"aisle": 3, "section": 2, "price": 2.99, "quantity": 1},
-    "Milk": {"aisle": 1, "section": 4, "price": 3.49, "quantity": 2},
-    "Rice": {"aisle": 3, "section": 1, "price": 4.99, "quantity": 1},
-    "Apples": {"aisle": 1, "section": 1, "price": 1.99, "quantity": 3},
-    "Chips": {"aisle": 5, "section": 3, "price": 4.49, "quantity": 1},
-    "Pasta": {"aisle": 5, "section": 1, "price": 2.49, "quantity": 2},
-    "Chicken": {"aisle": 6, "section": 4, "price": 8.99, "quantity": 1}
-}
+# cart = {
+#     "Bread": {"aisle": 3, "section": 2, "price": 2.99, "quantity": 1},
+#     "Milk": {"aisle": 1, "section": 4, "price": 3.49, "quantity": 2},
+#     "Rice": {"aisle": 3, "section": 1, "price": 4.99, "quantity": 1},
+#     "Apples": {"aisle": 1, "section": 1, "price": 1.99, "quantity": 3},
+#     "Chips": {"aisle": 5, "section": 3, "price": 4.49, "quantity": 1},
+#     "Pasta": {"aisle": 5, "section": 1, "price": 2.49, "quantity": 2},
+#     "Chicken": {"aisle": 6, "section": 4, "price": 8.99, "quantity": 1}
+# }
 
+#This function sorts all the items in the cart dictionary using bubble sort
 def sort_items(cart):
     items = []
 
@@ -38,7 +39,7 @@ def sort_items(cart):
                 is_sorted = False
     return items
 
-
+# This function creates a list of the aisles that actually have items in them
 def find_occupied_aisles(cart, items):
     # Create a list of aisles containing items, without duplicates
     occupied_aisles = []
@@ -50,6 +51,7 @@ def find_occupied_aisles(cart, items):
 
     return occupied_aisles
 
+#This function lets us do a snake pattern but skip aisles that dont have any items needed in them.
 def generate_route(cart):
     items = sort_items(cart)
     occupied_aisles = find_occupied_aisles(cart, items)
@@ -83,5 +85,21 @@ def generate_route(cart):
 
 
 
-route = generate_route(cart)
-print(route)
+def print_shopping_route(cart):
+    route = generate_route(cart)
+
+    if len(route) == 0:
+        print("Your shopping cart is empty.")
+        return
+
+    print("\nRecommended Shopping Route:")
+
+    for i in range(len(route)):
+        item = route[i]
+        aisle = cart[item]["aisle"]
+        section = cart[item]["section"]
+
+        print(f"{i+1}. {item} - Aisle {aisle}, Section {section}")
+
+
+# print_shopping_route(cart)

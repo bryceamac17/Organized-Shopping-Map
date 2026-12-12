@@ -4,10 +4,8 @@ from shopping_cart import save_cart, load_cart
 from cart import enter_item, find_item_location, checkout_summary
 
 def main():
-    """Test the assigned functions using the example cart from the PDF."""
-    cart = load_cart() #Should this be its own json file we manage? 
+    cart = load_cart()
 
-    # Keep the PDF's option numbers; layout options 4 and 5 are outside this scope.
     while True:
         print("\n1. Enter Item")
         print("2. Find Item Location")

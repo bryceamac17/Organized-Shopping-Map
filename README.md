@@ -40,3 +40,7 @@ The shopping cart data is saved in cart.json, it starts with a sample of 15 diff
 - sorting.py - Sorting and shopping route
 - layout.py - Visual shopping map
 - shopping_cart.py - Saving and loading cart data
+
+## Changes to Project Scope
+
+We implemented all six planned menu options. We used a snake pattern shopping route and a horizontal ASCII map. The optional extensions were not implemented.

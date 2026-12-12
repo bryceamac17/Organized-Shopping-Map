@@ -12,6 +12,14 @@ We created our program to help grocery shoppers, especially those shoppung for d
 ## How to Run
 Open the project folder in VS Code, open main.py, and click the Run button in the top right corner.
 
+## Python Version
+Python 3.14.7
+
+## Known Limitations
+- Each aisle is limited to four sections.
+- Items cannot be edited or removed through the menu.
+- The shopping route may not always be the shortest possible route.
+
 ## Features
 1. Enter Item - Allows the user to add an item with is aisle, section, price, and quantity
 2. Find Item Location - Searches the cart for the location of a specific item

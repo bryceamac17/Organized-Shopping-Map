@@ -11,6 +11,7 @@ We created our program to help grocery shoppers, especially those shoppung for d
 
 ## How to Run
 Open the project folder in VS Code, open main.py, and click the Run button in the top right corner.
+Also, you could run the program from the terminal using "py main.py"
 
 ## Python Version
 Python 3.14.7

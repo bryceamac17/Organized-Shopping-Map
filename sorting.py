@@ -1,21 +1,4 @@
-#This is a temporary shopping cart dictionary I am using to start coding
-# cart = {
-#     "Bread": {"aisle": 3, "section": 2, "price": 2.99, "quantity": 1},
-#     "Milk": {"aisle": 1, "section": 4, "price": 3.49, "quantity": 2},
-#     "Rice": {"aisle": 3, "section": 1, "price": 4.99, "quantity": 1}
-# }
-
-# cart = {
-#     "Bread": {"aisle": 3, "section": 2, "price": 2.99, "quantity": 1},
-#     "Milk": {"aisle": 1, "section": 4, "price": 3.49, "quantity": 2},
-#     "Rice": {"aisle": 3, "section": 1, "price": 4.99, "quantity": 1},
-#     "Apples": {"aisle": 1, "section": 1, "price": 1.99, "quantity": 3},
-#     "Chips": {"aisle": 5, "section": 3, "price": 4.49, "quantity": 1},
-#     "Pasta": {"aisle": 5, "section": 1, "price": 2.49, "quantity": 2},
-#     "Chicken": {"aisle": 6, "section": 4, "price": 8.99, "quantity": 1}
-# }
-
-#This function sorts all the items in the cart dictionary using bubble sort
+# This function sorts all the items in the cart dictionary using bubble sort
 def sort_items(cart):
     items = []
 
@@ -100,6 +83,3 @@ def print_shopping_route(cart):
         section = cart[item]["section"]
 
         print(f"{i+1}. {item} - Aisle {aisle}, Section {section}")
-
-
-# print_shopping_route(cart)
